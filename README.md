@@ -11,7 +11,7 @@
 - 🔭 I’m currently working on [CleverWick](https://github.com/sanath-kumar-s/CleverWick)
 - 🌱 I’m currently learning **React, TypeScript**
 - 🔭 I’m currently working on [Python-beginner-Projects](https://github.com/sanath-kumar-s/Python-beginner-projects)
-- 📫 How to reach me **sanathkumar5638@gmail.com**
+- 📫 How to reach me **sanathks2009@gmail.com**
 
 <br>
 <p align="center">
